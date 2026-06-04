@@ -1,0 +1,43 @@
+# =====================
+# Laravel (api/)
+# =====================
+api/vendor/
+api/.env
+api/.env.backup
+api/.env.production
+api/storage/logs/*
+api/storage/framework/cache/*
+api/storage/framework/sessions/*
+api/storage/framework/views/*
+api/bootstrap/cache/*
+api/node_modules/
+api/public/hot
+api/public/storage
+
+# =====================
+# React (my-app/)
+# =====================
+my-app/node_modules/
+my-app/.env
+my-app/.env.local
+my-app/.env.development.local
+my-app/.env.test.local
+my-app/.env.production.local
+my-app/build/
+my-app/dist/
+
+# =====================
+# General
+# =====================
+.DS_Store
+Thumbs.db
+*.log
+*.zip
+*.tar.gz
+.idea/
+.vscode/
+*.suo
+*.user
+./Looping3.loo
+./Looping3.lo1
+./Capture.PNG
