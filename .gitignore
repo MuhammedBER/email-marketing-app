@@ -38,6 +38,7 @@ Thumbs.db
 .vscode/
 *.suo
 *.user
-./Looping3.loo
-./Looping3.lo1
-./Capture.PNG
+# Project specific
+Looping3.loo
+Looping3.lo1
+Capture.PNG
